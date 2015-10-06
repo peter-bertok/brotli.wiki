@@ -2,7 +2,7 @@
 This is where I am collecting a list of issues, notes, and critiques of the Rust language in the course of translating the Google Brotli decoder from C.
 
 ## Implicit Integer Casts
-Rust has a habit of complaining about incompatible types, even in cases where an automatic cast should be available. For example, adding a smaller integer to a large one should always work, but doesn't:
+Rust has a habit of complaining about incompatible types, even in cases where an automatic cast should be available. For example, adding a smaller integer to a larger one should always work, but doesn't.
 
      expected `u16`,
         found `u32`
