@@ -50,3 +50,14 @@ An interesting case is this macro, which checks if a value is known at compile t
 ```
 
 The biggest gap is the bit/byte manipulation instructions. Some are present, but the ARM `rbit` instruction, for example, is missing.
+
+## Fixed-sized arrays can't derive the 'Default' trait
+This should compile, but doesn't:
+```rust
+#[derive(Default)]
+struct Foo {
+    bar: [i32;4]
+}
+```
+
+
