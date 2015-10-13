@@ -21,6 +21,9 @@ dst.write( src ).unwrap();
 ```
 Eww....
 
+## Indexed and IndexedMut only accept `usize`
+Opened a Rust issue: https://github.com/rust-lang/rust/issues/29010
+
 ## Missing Intrinsics
 Google has put some effort into optimising Brotli for mobile devices. For example, there are short functions and macros defined in a number of places that expose compiler optimisations or native instructions. Such macros fall through to plain C code on platforms that are missing native support. Rust has some of these instructions or compiler hints exposed in the standard library, but key ones are missing.
 
